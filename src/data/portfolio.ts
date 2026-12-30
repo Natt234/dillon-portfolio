@@ -77,7 +77,7 @@ export const projects: Project[] = [
     tags: ["Python", "Jupyter Notebook", "Streamlit", "KNN"],
     liveUrl: "https://kuliner-knn.streamlit.app/",
     githubUrl: "https://github.com/Kulacinos/kuliner-knn",
-    accent: "from-indigo-50 via-blue-50 to-violet-50",
+    accent: "from-indigo-500/20 via-blue-500/15 to-violet-500/20",
     badge: "Recommendation System",
   },
   {
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     tags: ["TypeScript", "Three.js", "React 18", "Tailwind CSS"],
     liveUrl: "https://vinyl-shelf-3d-pxfl.vercel.app/",
     githubUrl: "https://github.com/Natt234/vinyl-shelf-3d",
-    accent: "from-violet-50 via-purple-50 to-indigo-50",
+    accent: "from-violet-500/20 via-purple-500/15 to-indigo-500/20",
     badge: "Interactive 3D Web",
   },
   {
@@ -98,7 +98,7 @@ export const projects: Project[] = [
     role: "Data & ML Developer",
     tags: ["Python", "PCA", "Fuzzy C-Means", "Data Mining"],
     githubUrl: "https://github.com/Natt234/Project-_PCA_FCM",
-    accent: "from-sky-50 via-indigo-50 to-slate-50",
+    accent: "from-sky-500/20 via-indigo-500/15 to-cyan-500/20",
     badge: "Knowledge Discovery",
   },
 ];
